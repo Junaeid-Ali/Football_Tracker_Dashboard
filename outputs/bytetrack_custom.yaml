@@ -1,0 +1,7 @@
+fuse_score: true
+match_thresh: 0.65
+new_track_thresh: 0.45
+track_buffer: 8
+track_high_thresh: 0.45
+track_low_thresh: 0.225
+tracker_type: bytetrack
